@@ -4951,9 +4951,9 @@ jetifier@^1.6.2, jetifier@^1.6.5:
   integrity sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==
 
 js-yaml@^3.13.1:
-  version "3.13.1"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.13.1.tgz#aff151b30bfdfa8e49e05da22e7415e9dfa37847"
-  integrity sha512-YfbcO7jXDdyj0DGxYVSlSeQNHbD7XPWvrVWeVUujrQEoZzWJIRrCPoyk6kL6IAjAG2IolMK4T0hNUe0HOUs5Jw==
+  version "3.16.0"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.16.0.tgz#e5070ef9934d15ebfa0041062d8300b5701f5feb"
+  integrity sha512-LRD8aPHLsL9AJnm73ko4IFfpVF0DFc8kFJzE5H9Rbhr2jhPQvnp59Vjfk7tixDRzX6tuXnBE31JUiSmYzVEn8Q==
   dependencies:
     argparse "^1.0.7"
     esprima "^4.0.0"
